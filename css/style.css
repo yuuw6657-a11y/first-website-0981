@@ -1,0 +1,40 @@
+
+body {
+  text-align: center;
+  font-family: "M PLUS Rounded 1c", sans-serif;
+  background: #fff8e1;
+  color: #4e342e;
+}
+
+h1 {
+  margin: 0 0 40px;
+  text-align: center;
+  color: #e65100;
+}
+
+h2 {
+  margin: 12px 0 4px;
+  font-size: 2rem;
+  color: #bf360c;
+}
+
+p {
+    font-size: 1rem;
+    color: #bf360c;
+}
+
+#menu {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  max-width: 1000px;
+  margin: auto;
+  padding: 30px;
+}
+
+img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+
+}
